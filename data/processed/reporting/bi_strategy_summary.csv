@@ -1,0 +1,5 @@
+"strategy_name","score_threshold","total_customers","total_bad","flagged_customers","flagged_bad","flagged_non_event","retained_customers","retained_bad","manual_review_customers"
+"S00. Baseline",10,150000,10026,0,0,0,115745,7185,34255
+"S01. Conservative",7,150000,10026,3317,1467,1850,112428,5718,34255
+"S02. Balanced",5,150000,10026,10110,3183,6927,105635,4002,34255
+"S03. Aggressive",3,150000,10026,29681,5246,24435,86064,1939,34255
